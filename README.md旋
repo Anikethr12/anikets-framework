@@ -1,0 +1,110 @@
+<div align="center">
+
+![Aniket's Framework Banner](static/banner.png)
+
+# 🛡️ Aniket's Framework
+### *Next-Generation Security Recon & Automation*
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Kali Linux Supported](https://img.shields.io/badge/OS-Kali--Linux-blue.svg)](https://www.kali.org/)
+[![Security Research](https://img.shields.io/badge/Field-Security--Research-red.svg)](#)
+
+**Aniket's Framework** is an elite, modular security automation suite designed to empower researchers and bug bounty hunters. Built for precision and scale, it bridges the gap between complex reconnaissance and actionable vulnerability discovery.
+
+[Explore Features](#-key-features) • [Quick Start](#🚀-quick-start) • [Installation](#🛠️-installation) • [Architecture](#🏗️-architecture)
+
+---
+</div>
+
+## ✨ Key Features
+
+| Feature | Description |
+| :--- | :--- |
+| **🌍 Wildfire Engine** | Distributed subdomain discovery and wide-band scanning. |
+| **🔥 Fire-Starter** | Aggressive reconnaissance using multi-vector enumeration techniques. |
+| **🛰️ Cloud-Scan** | Deep-dive analysis of AWS S3 buckets and cloud-hosted infrastructure. |
+| **📉 Slowburn** | Passive, long-term monitoring for new program launches and acid-test vulnerabilities. |
+| **🎨 Pro Dashboard** | Full-stack React dashboard with MongoDB backend for result visualization. |
+
+---
+
+## 🏗️ Architecture
+
+Aniket's Framework utilizes a modular "Fire & Ember" architecture:
+
+- **Core Modules**: Orchestrators like `wildfire.py` that manage entire scan lifecycles.
+- **Sub-Modules**: Specialized scripts (`fire-starter.py`, `fire-scanner.py`) that perform specific technical tasks.
+- **Ember Templates**: Nuclei-based YAML templates for high-speed vulnerability identification.
+
+---
+
+## 🚀 Quick Start
+
+Prepare your **Kali Linux** environment and deploy with a single command:
+
+```bash
+# Clone the powerhouse
+git clone https://github.com/aniket-bhatti/anikets-framework.git
+cd anikets-framework
+
+# Initialize the ecosystem
+chmod +x install.sh
+./install.sh
+```
+
+---
+
+## 🛠️ Installation
+
+> [!IMPORTANT]
+> **Kali Linux Required**: This framework is optimized for the latest version of Kali Linux. Running outside of this environment may lead to tool dependency mismatches.
+
+### Commands
+```bash
+./install.sh
+```
+
+*For ARM/M1/M2 Processors:*
+```bash
+./install.sh --arm
+```
+
+---
+
+## 🖥️ Operation
+
+### Running the Dashboard
+To start the full-stack management console (React + Node.js + MongoDB):
+```bash
+./run.sh
+```
+
+### CLI Automation
+For advanced users who prefer the terminal:
+```bash
+python3 toolkit/wildfire.py --start --cloud --scan
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are what make the security community amazing! Feel free to fork, create branches, and submit Pull Requests.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+<div align="center">
+  Developed with ❤️ by <b>Aniket Bhatti</b>
+</div>
