@@ -1,115 +1,108 @@
+<div align="center">
 
-<h1 align="center">
-  Aniket's Framework
-</h1>
+![Aniket's Framework Banner](static/banner.png)
 
-<h3 align="center"><em>VERSION 2 ALPHA IS COMING SOON!!</em></h3>
+# 🚀 Aniket's Framework
+### *The Ultimate Security Recon & Automation Suite*
 
-<h4 align="center"><strong>Designed to Help Aspiring Researchers Start Their Bug Bounty Journey and "Earn While You Learn"</strong> -- <em>by Aniket Bhatti</em></h4>
+[![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Maintainer](https://img.shields.io/badge/Maintainer-Aniket%20Bhatti-blueviolet.svg)](#)
+[![Field](https://img.shields.io/badge/Field-Offensive%20Security--Research-red.svg)](#)
 
+**Aniket's Framework** is an enterprise-grade, modular security ecosystem designed to orchestrate complex reconnaissance and vulnerability discovery at scale. Created with a focus on efficiency, visibility, and automation, it bridges the gap between raw data collection and high-impact security findings.
 
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#install">Install</a> •
-  <a href="#core-modules">Modules</a> •
-  <a href="#troubleshooting">Troubleshooting</a> •
-  <a href="#frequently-asked-questions">FAQs</a>
-</p>
+[Technical Details](#-technical-stack) • [Methodology](#-recon-methodology) • [Installation](#🛠️-setup--installation) • [Author](#-meet-the-developer)
 
-## About
+---
+</div>
 
-Howdy!  My name is Aniket Bhatti. The code in this repository is a collection of scripts designed to help automate many of the common Bug Bounty hunting processes. Over time, I've built a simple web application with a MongoDB connection to manage findings and identify valuable data points.
+## 🛠️ Technical Stack
 
-**Aniket's Framework** is designed to provide aspiring Application Security Engineers with tools they need to leverage Bug Bounty hunting as a means to learn valuable, real-world AppSec concepts. My goal is to lower the barrier of entry for Bug Bounty hunting by providing easy-to-use automation tools.
+This project demonstrates proficiency across the full development and security stack:
 
-In addition to using this tool for Bug Bounty Hunting, aspiring engineers can also use this Github Repository as a canvas to practice collaborating with other developers! Each Script (Ex: `wildfire.py` or `slowburn.py`) is basically an algorithm that runs the Modules (Ex: `fire-starter.py` or `fire-scanner.py`) in a specific pattern for a desired result. 
+| Category | technologies |
+| :--- | :--- |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![SASS](https://img.shields.io/badge/SASS-CC6699?style=flat&logo=sass&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) |
+| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white) |
+| **Security** | ![Nuclei](https://img.shields.io/badge/Nuclei-Security-ff69b4) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kali](https://img.shields.io/badge/Kali-Linux-blue?logo=kali-linux) |
 
-My hope is that this modular framework will act as a canvas to help share what I've learned over my career to the next generation of Security Engineers!
+---
 
-## Quick Start
+## 🔬 Recon Methodology
 
-Paste this code block into a clean installation of [Kali Linux 2023.4](https://www.kali.org/get-kali/#kali-installer-images) to download, install, and run the latest stable Alpha version of the framework:
-```
-# Installation commands
+Aniket's Framework implements a multi-phase security lifecycle that mirrors professional penetration testing standards:
+
+### 1. 📡 Passive Intelligence
+Leverages OSINT and non-intrusive data sources (Gau, Github OSINT, Shosubgo) to map the initial attack surface without triggering alerts.
+
+### 2. ⚡ Active Enumeration
+Uses high-performance discovery engines (**Wildfire**, **Fire-Starter**) to identify subdomains, cloud assets, and hidden web servers via DNS brute-forcing and port analysis.
+
+### 3. 🔍 Vulnerability Validation
+Orchestrates automated scanning using the **Ember Template Engine** (based on Nuclei) to identify critical exposures including:
+- Cloud misconfigurations (S3 Leaks)
+- CVND/CVE based exposures
+- SSL/TLS weaknesses
+- Misconfigured security headers
+
+---
+
+## 🎨 Enterprise Dashboard
+
+Unlike simple CLI tools, Aniket's Framework features a **React-driven management console** that allows researchers to:
+- **Visualize Findings**: Real-time updates of discovered FQDNs and vulnerabilities.
+- **Export Data**: One-click JSON exports for reporting.
+- **Screenshot Gallery**: Automated visual verification of live web assets.
+- **Unified Logging**: Centralized MongoDB logs for cross-session analysis.
+
+---
+
+## 🛠️ Setup & Installation
+
+Optimized for **Kali Linux 2023.4** environments.
+
+```bash
+# Clone the repository
+git clone https://github.com/Anikethr12/anikets-framework.git
 cd anikets-framework
+
+# Run the automated installer
+chmod +x install.sh
 ./install.sh
 ```
 
-## Install
+<details>
+<summary><b>Detailed Prerequisites (Click to Expand)</b></summary>
 
-Aniket's Framework includes a script that installs all the necessary tools, packages, etc. that are needed to run the framework on a clean installation of [Kali Linux 2023.4](https://www.kali.org/get-kali/#kali-installer-images).
+- Python 3.8+
+- Node.js & npm (latest LTS)
+- MongoDB Community Server
+- Docker (for database containerization option)
+</details>
 
-***Please note that the only supported installation of this framework is on a clean installation of Kali Linux. If you choose to try and run the framework outside of a clean Kali install, I will not be able to help troubleshoot if you have any issues.***
+---
 
-```
-./install.sh
-```
+## 🛣️ Roadmap & Future Vision
 
-**If you are using an ARM Processor, you will need to add the --arm flag to all Install/Run scripts**
+- [ ] **AI-Powered Analysis**: Integrating LLMs for automated triage of scan results.
+- [ ] **Distributed Scanning**: Headless node support for multi-server scanning.
+- [ ] **Custom Plugin API**: Allow community templates to be integrated dynamically.
 
-```
-./install.sh --arm
-```
+---
 
-## Run the Web Application (Client and Server)
+## 👨‍💻 Meet the Developer
 
-Once the installation is complete, you will be given the option to run the application by entering `Y`. If you choose not the run the application immediately, or if you need to run the application after a reboot, simply navigate to the root directly and run the `run.sh` bash script.
+**Aniket Bhatti**
+*Security Researcher & Automation Engineer*
 
-```
-./run.sh
-```
+I am passionate about building tools that solve real-world security challenges. Aniket's Framework is the culmination of my research into automation, cloud security, and scalable infrastructure.
 
-## Core Modules
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aniketbhatti/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/Anikethr12)
 
-Aniket's Framework's Core Modules are used to determine the basic scanning logic. Each script is designed to support a specific recon methodology based on what the user is trying to accomplish.
-
-### Wildfire
-
-At this time, the Wildfire script is the most widely used Core Module in Aniket's Framework. The purpose of this module is to allow the user to scan multiple targets that allow for testing on any subdomain discovered by the researcher.
-
-How it works:
-
-1. The user adds root domains through the Graphical User Interface (GUI) that they wish to scan for hidden subdomains
-2. Wildfire sorts each of these domains based on the last time they were scanned to ensure the domain with the oldest data is scanned first
-3. Wildfire scans each of the domains using the Sub-Modules based on the flags provided by the user.  
-
-#### Command Line Interface (CLI)
-
-All Core Modules for Aniket's Framework are stored in the `/toolkit` directory. Simply navigate to the directory and run `wildfire.py` with the necessary flags. At least one Sub-Module flag must be provided.
-
-```
-python3 wildfire.py --start --cloud --scan
-```
-
-### Slowburn
-
-Unlike the Wildfire module, which requires the user to identify target domains to scan, the Slowburn module does that work for you.
-
-To initalize Slowburn, simply run the following command:
-
-```
-python3 slowburn.py --initialize
-```
-
-## Sub-Modules
-
-Aniket's Framework's Sub-Modules are designed to be leveraged by the Core Modules to divide the Recon & Enumeration phases into specific tasks.
-
-### Fire-Starter
-
-Fire-Starter is the first step to performing recon against a target domain. The goal of this script is to collect a wealth of information about the attack surface of your target.
-
-### Fire-Scanner
-
-Fire-Scanner uses the results of Fire-Starter and Fire-Cloud to perform Wide-Band Scanning against all subdomains and cloud services that have been discovered from previous scans.
-
-## Troubleshooting
-
-The **vast majority** of issues installing and/or running Aniket's Framework are caused by not installing the tool on a clean installation of Kali Linux.  
-
-## Frequently Asked Questions
-
-Coming soon...
-ly Asked Questions
-
-Coming soon...
+---
+<div align="center">
+  Generated with pride to secure the digital frontier.
+</div>
